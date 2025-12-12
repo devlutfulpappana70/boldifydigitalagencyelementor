@@ -1,0 +1,2449 @@
+{
+    "version": "0.4",
+    "title": "Team",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "79ffa4e3",
+            "settings": {
+                "flex_direction": "row",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/30.jpg",
+                    "id": 375,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "gradient",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.83,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "228",
+                    "right": "0",
+                    "bottom": "114",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "175",
+                    "right": "30",
+                    "bottom": "84",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "187",
+                    "right": "20",
+                    "bottom": "86",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=e56675b",
+                    "background_overlay_color_b": "globals\/colors?id=52838be"
+                }
+            },
+            "elements": [
+                {
+                    "id": "524f8ce0",
+                    "settings": {
+                        "flex_direction": "row",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "flex_justify_content": "center",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "35727bfa",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 42,
+                                    "sizes": []
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 68,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "753be130",
+                                    "settings": {
+                                        "title": "our team",
+                                        "typography_font_family": "Urbanist",
+                                        "typography_font_size": {
+                                            "unit": "em",
+                                            "size": 5.8,
+                                            "sizes": []
+                                        },
+                                        "typography_font_size_tablet": {
+                                            "unit": "em",
+                                            "size": 3.3,
+                                            "sizes": []
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "em",
+                                            "size": 3.1,
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "400",
+                                        "typography_text_transform": "capitalize",
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "-12",
+                                            "right": "0",
+                                            "bottom": "-11",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "align_mobile": "center",
+                                        "__globals__": {
+                                            "title_color": ""
+                                        },
+                                        "typography_line_height": {
+                                            "unit": "em",
+                                            "size": 1.1,
+                                            "sizes": []
+                                        },
+                                        "header_size": "h1",
+                                        "align": "center",
+                                        "_background_color_stop_tablet": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_color_stop_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_color_b_stop_tablet": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_color_b_stop_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_gradient_angle_tablet": {
+                                            "unit": "deg",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_gradient_angle_mobile": {
+                                            "unit": "deg",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_gradient_position_tablet": "center center",
+                                        "_background_gradient_position_mobile": "center center",
+                                        "_background_hover_color_stop_tablet": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_color_stop_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_color_b_stop_tablet": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_color_b_stop_mobile": {
+                                            "unit": "%",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_gradient_angle_tablet": {
+                                            "unit": "deg",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_gradient_angle_mobile": {
+                                            "unit": "deg",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "_background_hover_gradient_position_tablet": "center center",
+                                        "_background_hover_gradient_position_mobile": "center center"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "77f5e6e8",
+                                    "settings": {
+                                        "align": "center"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "10dd9da6",
+            "settings": {
+                "flex_direction": "row",
+                "content_width": "full",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "50",
+                    "left": "0",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "7b4306da",
+                    "settings": {
+                        "background_background": "classic",
+                        "padding": {
+                            "unit": "px",
+                            "top": "30",
+                            "right": "30",
+                            "bottom": "30",
+                            "left": "30",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "20",
+                            "bottom": "20",
+                            "left": "20",
+                            "isLinked": true
+                        },
+                        "animation": "none",
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=f2a47ca"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "41cc6416",
+                            "settings": {
+                                "carousel": [
+                                    {
+                                        "id": 40,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/a11.png"
+                                    },
+                                    {
+                                        "id": 41,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/0logoipsum-262-1.png"
+                                    },
+                                    {
+                                        "id": 42,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/a12.png"
+                                    },
+                                    {
+                                        "id": 43,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/a13.png"
+                                    },
+                                    {
+                                        "id": 44,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/a14.png"
+                                    },
+                                    {
+                                        "id": 45,
+                                        "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/a15.png"
+                                    }
+                                ],
+                                "thumbnail_size": "full",
+                                "slides_to_show": "5",
+                                "slides_to_scroll": "1",
+                                "navigation": "none",
+                                "autoplay_speed": 500,
+                                "speed": 7000,
+                                "image_spacing": "custom",
+                                "image_spacing_custom": {
+                                    "unit": "px",
+                                    "size": 53,
+                                    "sizes": []
+                                },
+                                "gallery_vertical_align": "center",
+                                "slides_to_show_tablet": "4",
+                                "slides_to_show_mobile": "2",
+                                "slides_to_scroll_tablet": "1",
+                                "slides_to_scroll_mobile": "1"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-carousel",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "36f2c626",
+            "settings": {
+                "flex_direction": "row",
+                "margin_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "30",
+                    "bottom": "80",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "56",
+                    "right": "20",
+                    "bottom": "80",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "217a8329",
+                    "settings": {
+                        "flex_direction": "column",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "532b2b77",
+                            "settings": {
+                                "flex_direction": "row",
+                                "flex_direction_tablet": "column",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "1ad08eb2",
+                                    "settings": {
+                                        "flex_direction": "row",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5a86cf42",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "6629a866",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "297c7c1e",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/23-15.jpg",
+                                                                    "id": 190,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "4e5f5c74",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "40ea25c3",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "236363e",
+                                                                    "settings": {
+                                                                        "title": "juliana silva",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "566bc04d",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "5a4d59e9",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "25e81fa3",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "be63bee",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "36318f92",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "14f1c82f",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/24-15.jpg",
+                                                                    "id": 191,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "72e4f644",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "4647aaec",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "2d9c6a3b",
+                                                                    "settings": {
+                                                                        "title": "axel smith",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "8f5b0e8",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "62d80d80",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "67b9d700",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "28f04224",
+                                    "settings": {
+                                        "flex_direction": "row",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "35e620f4",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "4a1b506a",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "38d277cc",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/25-16.jpg",
+                                                                    "id": 192,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "77e3720e",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "75f09fc",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "47c270e2",
+                                                                    "settings": {
+                                                                        "title": "diana rose",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "49c1f58f",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "245619b8",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "365d7493",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "753c641",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "5e5ba9e1",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "1147fa62",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/48-5.jpg",
+                                                                    "id": 762,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "77e0f2e1",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "4855c5a0",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "470434cb",
+                                                                    "settings": {
+                                                                        "title": "estelle darcy",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "4a0d4904",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "6e5cfb3d",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "7061af20",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "2f52667",
+                            "settings": {
+                                "flex_direction": "row",
+                                "flex_direction_tablet": "column",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "a8ed08f",
+                                    "settings": {
+                                        "flex_direction": "row",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "59dd39f3",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "35a338",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "321558aa",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/49-3.jpg",
+                                                                    "id": 767,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "3b1d01d6",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "314ae88c",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "7e75cce4",
+                                                                    "settings": {
+                                                                        "title": "Edward k.",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "3bcb027",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "5df94624",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "5cf4924d",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "563396a6",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "65c518a9",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "3ea93e24",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/50-2.jpg",
+                                                                    "id": 768,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "3e41b0e9",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "41692aa8",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "45d0ba86",
+                                                                    "settings": {
+                                                                        "title": "Kahfi a.",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "347f29bc",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "3764f854",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "2b495422",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                },
+                                {
+                                    "id": "53393b7d",
+                                    "settings": {
+                                        "flex_direction": "row",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "df9e280",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "margin_mobile": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "30",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "7d514c48",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "58ef5f62",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/51-2.jpg",
+                                                                    "id": 769,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "5c629196",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "241a115c",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "5b1d0a57",
+                                                                    "settings": {
+                                                                        "title": "achmed",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "1ef0e80f",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "5a4130f",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "226df740",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        },
+                                        {
+                                            "id": "38b424",
+                                            "settings": {
+                                                "background_background": "classic",
+                                                "border_border": "solid",
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "border_radius": {
+                                                    "unit": "px",
+                                                    "top": "25",
+                                                    "right": "25",
+                                                    "bottom": "25",
+                                                    "left": "25",
+                                                    "isLinked": true
+                                                },
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "15",
+                                                    "right": "15",
+                                                    "bottom": "15",
+                                                    "left": "15",
+                                                    "isLinked": true
+                                                },
+                                                "__globals__": {
+                                                    "background_color": "globals\/colors?id=9276a05",
+                                                    "border_color": "globals\/colors?id=b2f117a"
+                                                }
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "2cb55e0c",
+                                                    "settings": {
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "157a9acd",
+                                                            "settings": {
+                                                                "image": {
+                                                                    "url": "https:\/\/kitpro.site\/boldify\/wp-content\/uploads\/sites\/272\/2024\/09\/52-1.jpg",
+                                                                    "id": 770,
+                                                                    "size": "",
+                                                                    "alt": "",
+                                                                    "source": "library"
+                                                                },
+                                                                "image_border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "20",
+                                                                    "right": "20",
+                                                                    "bottom": "20",
+                                                                    "left": "20",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [],
+                                                            "isInner": false,
+                                                            "widgetType": "image",
+                                                            "elType": "widget"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                },
+                                                {
+                                                    "id": "642d03f5",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_wrap_mobile": "nowrap",
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "3d06193",
+                                                            "settings": {
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "3d310b88",
+                                                                    "settings": {
+                                                                        "title": "lilian key",
+                                                                        "typography_font_family": "Urbanist",
+                                                                        "typography_font_size": {
+                                                                            "unit": "em",
+                                                                            "size": 1.7,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_tablet": {
+                                                                            "unit": "em",
+                                                                            "size": 1.4,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_size_mobile": {
+                                                                            "unit": "em",
+                                                                            "size": "",
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "400",
+                                                                        "align": "left",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-15",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "title_color": ""
+                                                                        },
+                                                                        "header_size": "h6"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "heading",
+                                                                    "elType": "widget"
+                                                                },
+                                                                {
+                                                                    "id": "5936c758",
+                                                                    "settings": {
+                                                                        "editor": "<p>Agency Staff<\/p>",
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-10",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "text_color": "globals\/colors?id=b2f117a"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "text-editor",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "56837da6",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 31,
+                                                                    "sizes": []
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "2d3af561",
+                                                                    "settings": {
+                                                                        "selected_icon": {
+                                                                            "value": "icon icon-right-arrow",
+                                                                            "library": "ekiticons"
+                                                                        },
+                                                                        "view": "stacked",
+                                                                        "align": "right",
+                                                                        "hover_animation": "grow",
+                                                                        "size": {
+                                                                            "unit": "px",
+                                                                            "size": 24,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "_margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "-5",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "primary_color": "globals\/colors?id=b2f117a",
+                                                                            "secondary_color": "globals\/colors?id=52838be",
+                                                                            "hover_primary_color": "globals\/colors?id=5f8adcc",
+                                                                            "hover_secondary_color": "globals\/colors?id=52838be"
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "icon",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
